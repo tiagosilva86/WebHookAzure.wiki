@@ -1,1 +1,1 @@
-Welcome to the WebHookAzure wiki! Adding secret
+Welcome to the WebHookAzure wiki! 
